@@ -41,11 +41,11 @@ It was built as an academic project to simulate an online shopping platform with
 
 2. **Clone the Repository**
    ```bash
-   git clone https://github.com/wilson681/Online-Shopping-System-Watch.git
+   git clone https://github.com/wilson681/qtime.git
 3. **Open Project in Visual Studio**
 - Open **Visual Studio**  
 - Go to **File → Add → New Workplace Folder**  
-- Select the project folder (`Online-Shopping-System-Watch`)  
+- Select the project folder (`qtime`)
 
 4. **Import Database**
 - Start **XAMPP** (make sure Apache and MySQL are running)  
